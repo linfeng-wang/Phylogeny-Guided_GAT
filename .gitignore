@@ -1,0 +1,11 @@
+data_leaves_only3-1k/snp_features.csv
+models/variants-100k.csv
+cache/data_leaves_only3-withdr/snp_features.csv
+cache/data_leaves_only3/raw/snp_features.csv
+cache/data_leaves_only3/snp_features.csv
+models/cache_weights/
+models/cache/
+cache/
+# find . -type f -size +99M | awk -F. '{if (NF>1) print $NF}' | sort | uniq
+# git rm --cached ./cache/merged_data_/processed/snp_graphs.pt
+# git rm --cached ./cache/merged_data/processed/snp_graphs.pt
